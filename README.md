@@ -56,18 +56,24 @@ Build and compare five supervised classification models that predict whether a b
 assignment_project/
 |-- README.md
 |-- requirements.txt
+|-- bank-full.csv
 |-- test_data.csv
-|-- model_metrics.csv
-|-- data_summary.json
+|-- model_comparison.csv
+|-- model_comparison_visualization.png
 |-- figures/
 |   |-- class_distribution.png
 |   `-- model_metrics.png
 |-- model/
-|   |-- train_models.py
+|   |-- Bank_Marketing_Classification_Assignment.ipynb
 |   `-- *.joblib
-`-- report/
-    |-- ML_Assignment_2_Report.docx
-    `-- ML_Assignment_2_Report.pdf
+`-- metrics/
+    |-- model_metrics.csv
+    |-- confusion_logistic_regression.csv
+    |-- confusion_random_forest_ensemble.csv
+    |-- confusion_knn.csv
+    |-- confusion_decision_tree.csv
+    |-- confusion_naive_bayes.csv
+    `-- data_summary.json
 ```
 
 ## Execution instructions
