@@ -1,0 +1,46 @@
+{
+  "raw_rows": 45211,
+  "raw_columns": 17,
+  "duplicates_removed": 0,
+  "rows_after_cleaning": 45211,
+  "features": 16,
+  "numeric_features": [
+    "age",
+    "balance",
+    "day",
+    "duration",
+    "campaign",
+    "pdays",
+    "previous"
+  ],
+  "categorical_features": [
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "poutcome"
+  ],
+  "unknown_counts": {
+    "job": 288,
+    "marital": 0,
+    "education": 1857,
+    "default": 0,
+    "housing": 0,
+    "loan": 0,
+    "contact": 13020,
+    "month": 0,
+    "poutcome": 36959
+  },
+  "missing_after_unknown_conversion": 52124,
+  "train_rows": 36168,
+  "test_rows": 9043,
+  "positive_count": 5289,
+  "negative_count": 39922,
+  "positive_rate": 0.11698480458295547,
+  "seed": 42,
+  "winner_by_auc": "Random Forest (Ensemble)"
+}
